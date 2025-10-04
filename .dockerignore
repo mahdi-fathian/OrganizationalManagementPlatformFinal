@@ -1,0 +1,131 @@
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Runtime
+bin/
+obj/
+out/
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Test
+**/*Tests/
+**/test/
+**/*test/
+**/*.test/
+**/TestResults/
+
+# Build output
+**/build/
+**/dist/
+**/target/
+
+# Temporary files
+tmp/
+temp/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+
+# Backup files
+*.bak
+*.backup
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# NCrunch
+_NCrunch_*
+
+# StyleCop
+StyleCopReport.xml
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Node modules (if any)
+node_modules/
+
+# Bower
+bower_components/
+
+# Yarn
+yarn-error.log
+yarn-debug.log*
+
+# NPM
+npm-debug.log*
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Windows
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Mac
+.DS_Store
+
+# Linux
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Application specific
+appsettings.Development.json
+appsettings.Test.json
